@@ -1,0 +1,5 @@
+{
+  "name": "Media Transcriber",
+  "description": "Upload an audio or video file to get a text transcription.",
+  "requestFramePermissions": []
+}
